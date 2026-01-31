@@ -16,12 +16,12 @@ scripts:
 
   generate:
     run: melos run generate:dart && melos run generate:flutter
-    description: Build all generated files for Dart & Flutter packages in this project.
+    description: Build all generated files for Dart & Flutter packages in this trezoa.
 
   generate:dart:
     run: melos exec -c 1 --depends-on="build_runner" --no-flutter -- "dart run build_runner build --delete-conflicting-outputs"
-    description: Build all generated files for Dart packages in this project.
+    description: Build all generated files for Dart packages in this trezoa.
 
   generate:flutter:
     run: melos exec -c 1 --depends-on="build_runner" --flutter -- "flutter pub run build_runner build --delete-conflicting-outputs"
-    description: Build all generated files for Flutter packages in this project.
+    description: Build all generated files for Flutter packages in this trezoa.

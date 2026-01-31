@@ -5,11 +5,11 @@
 Flutter library that handles BLE operations for multiple devices.
 
 ## Contributing
-Feel free to open an new issue or a pull request to make this project better
+Feel free to open an new issue or a pull request to make this trezoa better
 
 ## Setup
 
-This project uses melos to manage all the packages inside this repo.
+This trezoa uses melos to manage all the packages inside this repo.
 
 Install melos: `dart pub global activate melos`
 Setup melos to point to the dependencies in your local folder: `melos bootstrap`
